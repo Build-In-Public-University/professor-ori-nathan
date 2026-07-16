@@ -1,0 +1,26 @@
+{
+  "schema": "bipu-ori-professor-profile/v0",
+  "handle": "Nathan",
+  "slug": "nathan",
+  "repo": "professor-ori-nathan",
+  "source": "open-research-institute-discord-public-mirror",
+  "source_archive": "https://github.com/leo-guinan/ori-discord-beamline-baseline/blob/main/data/public/content/archive.json",
+  "privacy_boundary": "Pseudonymous Discord handle and aggregate activity only; numeric Discord user IDs and raw message text excluded from this repo.",
+  "message_count": 4,
+  "active_days": 2,
+  "first_seen": "2026-03-07T17:53:50.606000+00:00",
+  "last_seen": "2026-03-10T22:34:56.037000+00:00",
+  "top_channels": [
+    {
+      "channel": "✨pitch-jam✨",
+      "messages": 3
+    },
+    {
+      "channel": "general",
+      "messages": 1
+    }
+  ],
+  "frequent_mentions": [],
+  "professor_gate": "https://chat.hitchhikersguidetothefuture.com/from/nathan?source=ori-discord&campaign=first-month",
+  "generated_at": "2026-07-16T20:21:45.541685+00:00"
+}
